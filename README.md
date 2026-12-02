@@ -11,7 +11,7 @@
 pick malts, hops and yeast for your own beer styles, pour them for a parade of strange regulars, and keep one eye on the
 door, because the alcohol inspectors of **LVV** are always one rumour away.
 
-- **Brew by feel, not by recipe.** Malts, hops and yeast mix into two dozen styles, from *kotikalja* to Baltic porter and sahti.
+- **Brew by feel, not by recipe.** Malts, hops and yeast mix into almost forty styles, from *kotikalja* to Baltic porter and sahti.
 - **Serve the weirdest regulars in town,** each with their own taste and requests.
 - **Dodge the LVV.** Every sale raises the risk. Bribe, hide the stash or go legit before the raid comes.
 - **Climb the global leaderboard.** The browser demo has a shared top list.
